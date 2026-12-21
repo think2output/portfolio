@@ -2,7 +2,7 @@
 
 PM / PO 직군 포트폴리오 사이트입니다. AI 네이티브 커리어 캠프 3차 프로젝트로 만들었습니다.
 
-- 사이트 주소: (배포 후 적기)
+- 사이트 주소: https://portfolio-jet-three-tl0oa5icqc.vercel.app
 
 ## 구성
 
