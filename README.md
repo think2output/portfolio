@@ -38,3 +38,4 @@ npm run dev
 - `brand.md`: 무엇을 말할지
 - `DESIGN.md`: 어떻게 보일지
 - `CLAUDE.md`: AI에게 준 작업 규칙
+- `docs/위임로그/`: AI에게 맡긴 일과 검증 기록 (6칸 양식)
